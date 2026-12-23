@@ -1,0 +1,32 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8e8e8;
+    font-family: Arial;
+}
+
+.container {
+    width: 80%;
+    max-width: 500px;
+    padding: 30px;
+    text-align: center;
+    background: white;
+    border: 2px solid #aaa;
+    border-radius: 20px;
+}
+
+.clock {
+    font-size: 55px;
+    font-weight: bold;
+    padding: 25px;
+    background: #172033;
+    color: white;
+    border-radius: 15px;
+}
+
+p {
+    color: gray;
+}
